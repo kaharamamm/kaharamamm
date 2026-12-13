@@ -6,20 +6,42 @@
 
 I’m **Ahmet Kadir Zengin**, a software engineer working across **full-stack applications, AI & multi-agent systems, software architecture, and desktop/mobile development**. I enjoy building reliable software with thoughtful interfaces — from industrial testing applications to experimental engineering tools.
 
-I also explore **game development** and reusable gameplay systems.
+I also make **games and creator tools** under my own studio, **[MCVC Games](https://mcvcgames.com/)**.
 
-**[Portfolio](https://www.ahmetkadirzengin.com/)** · **[LinkedIn](https://www.linkedin.com/in/ahmetkadirzengin/)** · **[Projects](https://www.ahmetkadirzengin.com/projects)**
+**[Portfolio](https://ahmetkadirzengin.com/)** · **[Projects](https://ahmetkadirzengin.com/projects)** · **[MCVC Games](https://mcvcgames.com/)** · **[LinkedIn](https://www.linkedin.com/in/ahmetkadirzengin/)**
 
 ---
 
-### Selected work
+### Featured
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/kaharamamm/StreamCamels"><img src="./assets/streamcamels.png" width="72" alt="StreamCamels icon"></a><br>
+<b><a href="https://github.com/kaharamamm/StreamCamels">StreamCamels</a></b><br>
+<sub>Windows & Linux app for Kick streamers with CamelBot, an AI chat bot that talks, moderates and runs the stream. Electron · TypeScript</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/kaharamamm/Lore-Forge"><img src="./assets/lore-forge.png" width="72" alt="Lore-Forge icon"></a><br>
+<b><a href="https://github.com/kaharamamm/Lore-Forge">Lore-Forge</a></b><br>
+<sub>Local-first desktop app for game worlds, lore and stories that catches contradictions in your canon. Electron · Preact · TypeScript</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://mcvcgames.com/arcanomaly/"><img src="./assets/arcanomaly.png" width="72" alt="Arcanomaly icon"></a><br>
+<b><a href="https://mcvcgames.com/arcanomaly/">Arcanomaly</a></b><br>
+<sub>Action roguelite where arcane magic meets future tech, by my studio <a href="https://mcvcgames.com/">MCVC Games</a>. In testing on Google Play. Unity · C#</sub>
+</td>
+</tr>
+</table>
+
+### More work
 
 | Project | What it explores |
 | :--- | :--- |
-| **AI-HQ** | Modular multi-agent software engineering, orchestration, and reusable knowledge. |
-| **UTEST Software Platform** | Industrial testing interfaces, real-time measurements, reporting, and cross-platform delivery tooling. |
-| **Game-Forge** | Modular systems and tooling for configurable game development. *In development.* |
-| **CamelBot** | Community automation and integrations across platforms. |
+| **AI-HQ** | Local-first AI workforce: one core, desktop, terminal and IDE clients, multi-agent orchestration. |
+| **Hermesona** | Local-first desktop AI workspace for projects, conversations and AI teams. |
+| **UTEST Software Platform** | Industrial testing interfaces, real-time measurements, reporting and cross-platform delivery tooling. |
+| **Game-Forge** | The studio's shared game-development knowledge base: rules, standards and reusable systems. |
 
 ## Technical Focus
 
