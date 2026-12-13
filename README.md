@@ -38,8 +38,8 @@ I also make **games and creator tools** under my own studio, **[MCVC Games](http
 
 | Project | What it explores |
 | :--- | :--- |
-| **AI-HQ** | Local-first AI workforce: one core, desktop, terminal and IDE clients, multi-agent orchestration. |
-| **Hermesona** | Local-first desktop AI workspace for projects, conversations and AI teams. |
+| **Hermesona** | Local-first desktop AI workspace: Claude, ChatGPT and Gemini in one chat, with a Team Lead that runs the team. |
+| **AI-HQ** | Multi-agent orchestration platform: one core, desktop, terminal and IDE clients. Its work continues in Hermesona. |
 | **UTEST Software Platform** | Industrial testing interfaces, real-time measurements, reporting and cross-platform delivery tooling. |
 | **Game-Forge** | The studio's shared game-development knowledge base: rules, standards and reusable systems. |
 
