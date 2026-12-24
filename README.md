@@ -40,6 +40,7 @@ I also make **games and creator tools** under my own studio, **[MCVC Games](http
 | :--- | :--- |
 | **Hermesona** | Local-first desktop AI workspace: Claude, ChatGPT and Gemini in one chat, with a Team Lead that runs the team. |
 | **AI-HQ** | Multi-agent orchestration platform: one core, desktop, terminal and IDE clients. Its work continues in Hermesona. |
+| **[Rulebook Tester](https://github.com/kaharamamm/Rulebook-Tester)** | Three AI agents play a card game from its 1914 rulebook, and the traces show which rules contradict each other. Led to a [confirmed bug report](https://github.com/getsentry/sentry-python/issues/8623) in Sentry's Python SDK. |
 | **UTEST Software Platform** | Industrial testing interfaces, real-time measurements, reporting and cross-platform delivery tooling. |
 | **Game-Forge** | The studio's shared game-development knowledge base: rules, standards and reusable systems. |
 
